@@ -1,5 +1,15 @@
 # 🌌 NASA Cloud Pipeline & Astro-Informatics ML Engine
 
+> **New version: [DoosriDharti](https://github.com/khurramrashidd/DoosriDharti)**
+> This project continues as **DoosriDharti**, a Streamlit app by [Ibtidaa Tech](https://ibtidaatech.com): every confirmed
+> planet from NASA in English, Hindi and Urdu, a 3D star map, tonight's sky from your city, and a "planet or false alarm"
+> model trained on NASA's own verdicts, with a public prediction record.
+> **Try it: [doosridharti.streamlit.app](https://doosridharti.streamlit.app)** · Code: [github.com/khurramrashidd/DoosriDharti](https://github.com/khurramrashidd/DoosriDharti)
+>
+> **Correction:** the model in this notebook was trained on labels made by a habitable-zone formula, so it learned the
+> formula instead of nature, and it found 0 of the 2 positives in its test. Please do not use its habitability
+> predictions. The notebook stays here as a record.
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
